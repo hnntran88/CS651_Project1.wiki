@@ -52,3 +52,4 @@ public class Profile_Bean implements Serializable {
 	}	
 }
 ```
+# Post_Use_Bean.java
